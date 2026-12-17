@@ -8,8 +8,8 @@ AI챗 로그 백업본 리더예요. 뽑아 둔 로그를 책장에 꽂아 두�
 
 | | 파일 |
 |---|---|
-| 안드로이드 (arm64) | [aic-log-reader-0.9.7-android-arm64.apk](https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.7-android-arm64.apk) |
-| 윈도우 (64비트) | [aic-log-reader-0.9.7-windows-x64-setup.exe](https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.7-windows-x64-setup.exe) |
+| 안드로이드 (arm64) | [aic-log-reader-0.9.9-android-arm64.apk](https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-android-arm64.apk) |
+| 윈도우 (64비트) | [aic-log-reader-0.9.9-windows-x64-setup.exe](https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-windows-x64-setup.exe) |
 
 - 안드로이드: APK를 받아 열면 "출처를 알 수 없는 앱" 설치 허용을 물어요. 책장 폴더를 읽으려면 처음에 "모든 파일 접근"을 허용해야 해요.
 - 윈도우: 서명이 없는 설치 파일이라 SmartScreen 경고가 떠요. "추가 정보"를 누른 뒤 "실행"을 누르면 설치돼요.

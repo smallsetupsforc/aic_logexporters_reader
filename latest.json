@@ -1,0 +1,10 @@
+{
+  "version": "0.9.9",
+  "pub_date": "2026-12-17T12:25:17Z",
+  "notes": "화면 언어 5가지, 큰 화 열기·찾기가 빨라지고 5,000개 넘는 찾기도 제대로, 책장 표지 크기 조절",
+  "page": "https://github.com/smallsetupsforc/aic_logexporters_reader#readme",
+  "downloads": {
+    "windows-x86_64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-windows-x64-setup.exe",
+    "android-arm64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-android-arm64.apk"
+  }
+}

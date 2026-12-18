@@ -1,10 +1,10 @@
 {
-  "version": "0.9.9",
-  "pub_date": "2026-12-17T12:25:17Z",
-  "notes": "화면 언어 5가지, 큰 화 열기·찾기가 빨라지고 5,000개 넘는 찾기도 제대로, 책장 표지 크기 조절",
+  "version": "0.9.10",
+  "pub_date": "2026-12-18T13:52:05Z",
+  "notes": "책장 정리(선반 · 책 폴더 만들기, 옮기기, 끌어서 순서 바꾸기 — 설정에서 잠금을 풀었을 때만) · 맨 위 낱장을 '낱장 모음'으로 · 낱장 표지와 표지 켜고 끄기 · 책 모양(가로세로 비율) 조절 · 발췌기 HTML 로그에서도 읽던 자리와 책갈피 · 큰 HTML 로그 빨라짐 · TXT · MD 이어 읽기 자리 어긋남 고침 · 다 읽음 오기록 고침",
   "page": "https://github.com/smallsetupsforc/aic_logexporters_reader#readme",
   "downloads": {
-    "windows-x86_64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-windows-x64-setup.exe",
-    "android-arm64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.9-android-arm64.apk"
+    "windows-x86_64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.10-windows-x64-setup.exe",
+    "android-arm64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.10-android-arm64.apk"
   }
 }

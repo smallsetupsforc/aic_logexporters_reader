@@ -1,10 +1,10 @@
 {
-  "version": "0.9.10",
-  "pub_date": "2026-12-18T13:52:05Z",
-  "notes": "책장 정리(선반 · 책 폴더 만들기, 옮기기, 끌어서 순서 바꾸기 — 설정에서 잠금을 풀었을 때만) · 맨 위 낱장을 '낱장 모음'으로 · 낱장 표지와 표지 켜고 끄기 · 책 모양(가로세로 비율) 조절 · 발췌기 HTML 로그에서도 읽던 자리와 책갈피 · 큰 HTML 로그 빨라짐 · TXT · MD 이어 읽기 자리 어긋남 고침 · 다 읽음 오기록 고침",
+  "version": "0.9.11",
+  "pub_date": "2026-12-18T14:50:51Z",
+  "notes": "폴더 책 장마다 간지 그림 · 낱장 목록에 간지 썸네일 · 보안 보완",
   "page": "https://github.com/smallsetupsforc/aic_logexporters_reader#readme",
   "downloads": {
-    "windows-x86_64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.10-windows-x64-setup.exe",
-    "android-arm64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.10-android-arm64.apk"
+    "windows-x86_64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.11-windows-x64-setup.exe",
+    "android-arm64": "https://github.com/smallsetupsforc/aic_logexporters_reader/raw/dist/aic-log-reader-0.9.11-android-arm64.apk"
   }
 }
